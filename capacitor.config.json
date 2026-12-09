@@ -1,0 +1,11 @@
+{
+  "appId": "in.tonyyy.bms",
+  "appName": "BMS Tracker",
+  "webDir": "www",
+  "backgroundColor": "#101010",
+  "server": {
+    "url": "https://tonyyy.in/bms/",
+    "cleartext": false,
+    "allowNavigation": ["tonyyy.in", "*.firebaseio.com", "*.googleapis.com", "*.gstatic.com"]
+  }
+}
